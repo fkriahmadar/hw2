@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('navbar.css') }}">
+    <link rel="stylesheet" href="{{ asset('home.css') }}">   
+    <link rel="stylesheet" href="{{ asset('footer.css') }}">
+    <title>{{ title || 'Seller Dashboard' }}</title>
+</head>
+<body>
+    @include('partials/navbar_seller')
+
+    <main class="main">
+        <p>Your Link <br>To The <br>Future</p>
+    </main>
+
+    <aside>
+    <h1>Mengapa memilih kami?</h1>
+    <div class="aside1">
+        <div><img src="{{ asset('img/jam.png') }}" alt="Akses Kapan Saja"></div>
+        <div class="content">
+            <h2>Akses Materi Kapan Saja</h2><br>
+            <p>Di Bimbelink, kami menghilangkan hambatan waktu dan lokasi belajar. Anda akan mendapatkan fleksibilitas penuh untuk mengakses perpustakaan konten kami yang luas, berisi ribuan video penjelasan, e-book premium, dan bank soal, 24 jam sehari, 7 hari seminggu. Anda dapat belajar dari laptop di kamar, tablet di kafe, atau bahkan dari ponsel saat dalam perjalanan. Dengan Bimbelink, materi pelajaran yang Anda butuhkan selalu ada, siap kapan pun Anda siap belajar.</p>
+        </div>
+    </div>
+    <div class="aside2">
+        <div class="content">
+            <h2>Terhubung dengan Pengajar Terbaik di Bidangnya</h2><br>
+            <p>Kualitas pengajar adalah kunci kesuksesan, dan Bimbelink memastikan Anda hanya belajar dari yang terbaik. Kami menyeleksi ketat para mentor dan guru ahli yang bukan hanya menguasai materi, tetapi juga memiliki kemampuan mengajar yang menarik dan memotivasi. Anda tidak hanya akan mendapatkan pelajaran teori, tetapi juga strategi dan trik jitu untuk menghadapi berbagai jenis soal. Koneksi dengan pengajar hebat inilah yang akan mempercepat pemahaman dan hasil belajar Anda.</p>
+        </div>
+        <div><img src="{{ asset('img/papan.png') }}" alt="Pengajar Terbaik"></div>
+    </div>
+    <div class="aside3">
+        <div><img src="{{ asset('img/kalender.png') }}" alt="Kurikulum Relevan"></div>
+        <div class="content">
+            <h2>Kurikulum yang Selalu Relevan dan Up-to-Date</h2><br>
+            <p>Dunia pendidikan terus bergerak, dan kurikulum yang usang tidak akan membawa Anda ke mana-mana. Bimbelink berinvestasi besar untuk memastikan semua materi kami selalu relevan dan up-to-date. Tim ahli kurikulum kami secara rutin memperbarui konten sesuai dengan standar pendidikan terbaru, perubahan soal UTBK, atau tren masuk universitas incaran. Dengan fokus pada materi esensial, kami memastikan setiap detik waktu belajar Anda dihabiskan untuk hal yang paling penting, memberikan Anda keunggulan kompetitif saat menghadapi ujian besar.</p>
+        </div>
+    </div>
+    <div class="aside4">
+        <div class="content">
+            <h2>Analisis Kemajuan Belajar yang Mendalam</h2><br>
+            <p>Belajar yang efektif adalah belajar yang terarah, bukan sekadar rajin. Sistem Bimbelink dibekali fitur Analisis Kemajuan Belajar yang mendalam. Setiap kuis, latihan soal, dan try out yang Anda kerjakan akan menghasilkan laporan detail yang mengidentifikasi kelemahan spesifik And. Anda tidak hanya tahu nilai Anda, tetapi Anda tahu mengapa nilai Anda seperti itu. Sistem kemudian secara cerdas akan merekomendasikan materi dan latihan yang harus Anda ulangi. Ini adalah proses belajar yang didukung data, mengubah dugaan menjadi kepastian, dan memastikan Anda fokus pada area yang paling membutuhkan perbaikan.</p>
+        </div>
+        <div><img src="{{ asset('img/diagram.png') }}" alt="Analisis Kemajuan"></div>
+    </div>
+    </aside>
+
+    @include('partials/footer')
+</body>
+</html>

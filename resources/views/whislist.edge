@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ asset('navbar.css') }}">
+    <link rel="stylesheet" href="{{ asset('style_whislist.css') }}">
+    <title>{{ title || 'Wishlist' }}</title>
+</head>
+<body>
+    @include('partials/navbar')
+
+    <header class="header"><a href="/services">< Kembali ke Halaman</a></header>
+    <div class="empty"></div>
+
+    <main class="container">
+        <div class="main1">
+            <p>Your Whislist ({{ items.length || 0 }} Item)</p>
+        </div>
+
+        @if(items && items.length)
+            @each(item in items)
+                <div class="main2">
+                    <div class="main2_1">
+                        <img src="{{ asset(item.image) }}" alt="{{ item.name }}">
+                    </div>
+                    <div class="main2_2">
+                        <p class="title">{{ item.name }}</p>
+                        <p class="fill">Informasi singkat produk {{ item.name }}</p>
+                    </div>
+                    <div class="main2_3">
+                        <a href="/remove-from-wishlist?id={{ item.id }}">Hapus Dari Whislist</a>
+                    </div>
+                </div>
+            @endeach
+        @else
+            <p>No items in wishlist.</p>
+        @endif
+
+    </main>
+
+</body>
+</html>

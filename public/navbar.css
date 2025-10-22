@@ -1,0 +1,86 @@
+.navbar {
+    position: fixed;
+    right: 0;
+    left: 0;
+    height: 80px;
+    background-color: rgb(8, 9, 70);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px 0 30px;
+    border-bottom: 2px solid white;
+    z-index: 1;
+}
+
+.navbar1 {
+    display: flex;
+    align-items: center;
+}
+
+.navbar1 img{
+    width: 100px;
+    margin-top: 20px;
+}
+
+.navbar1 p{
+    font-size: 30px;
+    color: rgb(57, 144, 202);
+    font-weight: bolder;
+}
+
+.navbar1 span{
+    color: white;
+}
+
+.navbar2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 250px;
+}
+
+.navbar2 form input{
+    height: 30px;
+    background-color: rgb(146, 211, 255);
+    border-radius: 20px;
+    padding: 0 0 0 10px;
+    border: 2px solid rgb(8, 9, 70)
+}
+
+.navbar2 a{
+    color: white;
+    text-decoration: none;
+    background-color: rgb(57, 144, 202);
+    padding: 4px 10px 4px 10px;
+    border-radius: 20px;
+}
+
+.navbar3{
+    display: flex;
+    width: 450px;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.navbar3 .menu{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.navbar3 .menu:hover{
+    border-bottom: 1px solid white;
+}
+
+.navbar3 .profile{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #f7f7f7;
+    margin-bottom: 4px;
+    background-image: url(img/profile1.jpg);
+    background-size: cover;
+    border: 2px solid white;
+}

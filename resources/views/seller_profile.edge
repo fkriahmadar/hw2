@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil</title>
+    <link rel="stylesheet" href="style_profile.css">
+</head>
+<body>
+    <main class="container">
+        <div class="left">
+          <div class="left1">
+            <h1>Welcome {{ seller.username }}</h1>
+            <div class="img"></div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="right1">
+            <h1>My Profile</h1>
+            <div class="right2">
+                <p>My Role</p>
+                <p class="right2_1">Seller</p>
+            </div>
+            <div class="right2">
+                <p>Username</p>
+                <p class="right2_1">{{ seller.username }}</p>
+            </div>
+            <div class="right2">
+                <p>Email</p>
+                <p class="right2_1">{{ seller.email }}</p>
+            </div>
+            <div class="right2">
+                <p>Password</p>
+                <p class="right2_1">{{ seller.password }}</p>
+            </div>
+            <div class="right3">
+              <a href="/">Logout</a>
+            </div>
+          </div>
+        </div>
+    </main>
+</body>
+</html>

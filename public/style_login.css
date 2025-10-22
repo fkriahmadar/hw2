@@ -1,0 +1,136 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(227, 242, 255);
+}
+
+.container {
+    display: grid;
+    grid-template-areas: "left right";
+    grid-template-columns: 0.7fr 1fr;
+    column-gap: 10px;
+    box-sizing: border-box;
+}
+
+.container .left{
+    grid-area: left;
+    padding: 10px;
+}
+
+.left div{
+    background-color: aqua;
+    height: 630px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-image: url(img/login_bg.jpg);
+    background-size: cover;
+    padding: 20px 0 0 20px;
+    box-sizing: border-box ;
+    position: relative;
+    color: white;
+}
+
+.left div h1{
+    position: absolute;
+    top: 30px;
+    left: 90px;
+}
+
+.left div img{
+    width: 70px;
+}
+
+.left div a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    top: 35px;
+    right: 20px;
+    background-color: rgba(245, 245, 245, 0.3);
+    padding: 5px 10px 5px 10px;
+    border-radius: 20px;
+}
+
+.left div a:hover{
+    background-color: rgba(252, 252, 252, 0.8);
+}
+
+.left div p{
+    padding: 20px;
+    margin-top: 350px;
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.right{
+    grid-area: right;
+    padding: 100px 60px 20px 60px;
+}
+
+.right div{
+    box-sizing: border-box;
+}
+
+.right div p{
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.right div form{
+    display: flex;
+    column-gap: 10px;
+}
+
+.right div form input{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.right div .input2{
+    display: flex;
+    flex-direction: column;
+}
+
+.right div .input2_1 input{
+    font-size: 20px;
+    padding: 10px;
+    width: 634px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.right div .input2_1 button{
+    font-size: 20px;
+    padding: 10px;
+    width: 657px;
+    border-radius: 5px;
+    margin-top: 20px;
+    background-color: rgb(20, 20, 119);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.right div .input3 input{
+
+    margin-top: 20px;
+}
+
+.right div form a{
+    margin-top: 20px;
+    font-size: 15px;
+    text-decoration: none;
+    color:black;
+}
+
+.right div form a span{
+    color: blue;
+    text-decoration: underline;
+}   

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
+    <title>{{ title || 'Bimbelink' }}</title>
+</head>
+<body>
+   <nav class="navbar">
+        <div class="navbar1">
+            <img src="{{ asset('img/logo.png') }}" alt="Bimbelink Logo">
+            <p>Bimbe<span>link</span></p>
+        </div>
+        <div class="navbar2">
+            <form action="">
+                <input type="search" placeholder="Search">
+            </form>
+            <a href="#">Search</a>
+        </div>
+        <div class="navbar3">
+            <a class="menu" href="/">Home</a>
+            <a class="menu" href="/services">Services & Product</a>
+            <a class="menu" href="/cart">Cart</a>
+            <a class="menu" href="/login">Login</a>
+            <a href="/profile"><div class="profile"></div></a>
+        </div>
+    </nav>
+
+    {{-- Ini adalah tempat di mana konten spesifik halaman akan disisipkan --}}
+    @!section('content')
+
+   <footer>
+        <div class="footer1">
+            <h2>Siap merangkai masa depanmu? <br>Mulai coba gratis hari ini</h2>
+            <a href="/register">Daftar Sekarang</a>
+        </div>
+   </footer>
+</body>
+</html>
